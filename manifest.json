@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Bookmark New Tab",
+  "version": "1.0.0",
+  "description": "替换新标签页，展示收藏夹书签并支持拖拽排序",
+  "permissions": [
+    "bookmarks",
+    "storage",
+    "tabs"
+  ],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "16": "icons/icon16.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  }
+}
